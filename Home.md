@@ -2,6 +2,34 @@ Welcome to the spike wiki!
 
 Here is the original problem statement:
 
+# User Personas
+* Jesse - designer
+    * Goals
+        * To make the app as beautiful as possible
+        * With as efficient of a workflow as possible
+    * Challenge
+        * Having to communicating with developers in order to implement changes is inefficient & error prone
+    * How we help
+        * Enabling the designer to implement updates directly without having to communicate them to a dev
+* Eric - SW
+    * Goals
+        * Implement updates as efficiently as possible, with as smooth of a process as possible
+    * Challenge
+        * Being involved in small updates is a bother & distracts from real work
+        * UI programming is complicated & there is a lot of duplication between projects
+    * How we help
+        * Reduces dev involvement in small updates & iterations with client
+        * Enforces best practice architecture
+        * Helps enables more sharing between projects
+* PM - Product Manager person
+    * Goals
+        * Get the customer to agree on a specific design
+        * Make sure that the agreed upon design is what actually gets implemented
+    * Challenges
+        * Interacting with designers & devs to iterate over mockups is inefficient & error prone
+    * How we help
+        * More efficient way for application to leverage initial mockup effort
+
 # Background
 
 ## Background Nouns
@@ -45,36 +73,6 @@ Here is the original problem statement:
 * Online Bundle
     * A bundle that enables the application to run connected to the server / back end API
     * A subset of the Application codebase
-
-PERSONAS
-* Jesse - designer
-    * Goals
-        * To make the app as beautiful as possible
-        * With as efficient of a workflow as possible
-    * Challenge
-        * Having to communicating with developers in order to implement changes is inefficient & error prone
-    * How we help
-        * Enabling the designer to implement updates directly without having to communicate them to a dev
-* Eric - SW
-    * Goals
-        * Implement updates as efficiently as possible, with as smooth of a process as possible
-    * Challenge
-        * Being involved in small updates is a bother & distracts from real work
-        * UI programming is complicated & there is a lot of duplication between projects
-    * How we help
-        * Reduces dev involvement in small updates & iterations with client
-        * Enforces best practice architecture
-        * Helps enables more sharing between projects
-* PM - Product Manager person
-    * Goals
-        * Get the customer to agree on a specific design
-        * Make sure that the agreed upon design is what actually gets implemented
-    * Challenges
-        * Interacting with designers & devs to iterate over mockups is inefficient & error prone
-    * How we help
-        * More efficient way for application to leverage initial mockup effort
-
-
 
 Under the hood:
 * URL changes -> Page state changes -> Components change
