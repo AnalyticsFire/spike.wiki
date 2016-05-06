@@ -30,9 +30,9 @@ Here is the original problem statement:
     * How we help
         * More efficient way for application to leverage initial mockup effort
 
-# Background
+# Terminology
 
-## Background Nouns
+## Background Terminology - Nouns
 * Webpack configurations - Already exists
     * JavaScript library that loads a configuration file
     * Webpack is a javascript engine to create a Javascript/CSS application bundle given a webpack configuration file.
@@ -40,13 +40,11 @@ Here is the original problem statement:
     * Collection of JavaScript code, aka module, defining the logic of a page & the components in it.
     * Provides dependencies required by components
 
-## Background Verbs
+## Background Terminology - Verbs
 * Webpack compile
     * Extracts a subset of the codebase corresponding to a specific webpack configurations
 
-# New terminology
-
-## New nouns
+## New Terminology - Nouns
 * Page
     * A collection of components that can be displayed to the user.
         * Only one page is displayed to the user at a time.
