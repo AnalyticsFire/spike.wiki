@@ -101,11 +101,10 @@ NOTE:
 
 # North Star Stories
 
-## North Star Stories - Small tweak story
-
-ACME_CORP wants user’s middle names to be displayed on the dashboard when users log into ACME_APP. So Eric compiles an offline bundle of ACME_APP & emails it to Jesse. Because Eric had previously documented the Component Fields, Jesse is able to add the user’s middle name data to the component’s HTML template. He then makes some small tweaks to the component CSS to polish the way it looks & emails Eric a new zip file containing his changes. Eric then merges those changes into the code with a new PR. Now users middles names are displayed like ACME_CORP wants.
-
-
 ## North Star Stories - New project story
 
 ACME_CORP wants a new app for tracking WIDGETS. Starting from a default project template, Paul the PM creates a mockup of the new app using HTML + CSS. Paul iterates over several version of the mockup with ACME_CORP, finally converging on a final design. Eric takes this final mockup & React-ifies it so that it runs as an Offline Bundle. Paul then creates some tests to ensure certain important behavior get’s implemented down the road. Eric & team then go about programming the backend.
+
+## North Star Stories - Small tweak story
+
+ACME_CORP wants user’s middle names to be displayed on the dashboard when users log into ACME_APP. So Eric compiles an offline bundle of ACME_APP & emails it to Jesse. Because Eric had previously documented the Component Fields, Jesse is able to add the user’s middle name data to the component’s HTML template. He then makes some small tweaks to the component CSS to polish the way it looks & emails Eric a new zip file containing his changes. Eric then merges those changes into the code with a new PR. Now users middles names are displayed like ACME_CORP wants.
