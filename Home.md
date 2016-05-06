@@ -2,7 +2,9 @@ Welcome to the spike wiki!
 
 Here is the original problem statement:
 
-BACKGROUND NOUNS:
+# Background
+
+## Background Nouns
 * Webpack configurations - Already exists
     * JavaScript library that loads a configuration file
     * Webpack is a javascript engine to create a Javascript/CSS application bundle given a webpack configuration file.
@@ -10,17 +12,13 @@ BACKGROUND NOUNS:
     * Collection of JavaScript code, aka module, defining the logic of a page & the components in it.
     * Provides dependencies required by components
 
-
-
-
-BACKGROUND VERBS:
+## Background Verbs
 * Webpack compile
     * Extracts a subset of the codebase corresponding to a specific webpack configurations
 
+# New terminology
 
-
-
-NEW NOUNS:
+## New nouns
 * Page
     * A collection of components that can be displayed to the user.
         * Only one page is displayed to the user at a time.
@@ -47,6 +45,35 @@ NEW NOUNS:
 * Online Bundle
     * A bundle that enables the application to run connected to the server / back end API
     * A subset of the Application codebase
+
+PERSONAS
+* Jesse - designer
+    * Goals
+        * To make the app as beautiful as possible
+        * With as efficient of a workflow as possible
+    * Challenge
+        * Having to communicating with developers in order to implement changes is inefficient & error prone
+    * How we help
+        * Enabling the designer to implement updates directly without having to communicate them to a dev
+* Eric - SW
+    * Goals
+        * Implement updates as efficiently as possible, with as smooth of a process as possible
+    * Challenge
+        * Being involved in small updates is a bother & distracts from real work
+        * UI programming is complicated & there is a lot of duplication between projects
+    * How we help
+        * Reduces dev involvement in small updates & iterations with client
+        * Enforces best practice architecture
+        * Helps enables more sharing between projects
+* PM - Product Manager person
+    * Goals
+        * Get the customer to agree on a specific design
+        * Make sure that the agreed upon design is what actually gets implemented
+    * Challenges
+        * Interacting with designers & devs to iterate over mockups is inefficient & error prone
+    * How we help
+        * More efficient way for application to leverage initial mockup effort
+
 
 
 Under the hood:
@@ -84,33 +111,3 @@ ACME_CORP wants user’s middle names to be displayed on the dashboard when user
 #2 -- New project story
 
 ACME_CORP wants a new app for tracking WIDGETS. Starting from a default project template, Paul the PM creates a mockup of the new app using HTML + CSS. Paul iterates over several version of the mockup with ACME_CORP, finally converging on a final design. Eric takes this final mockup & React-ifies it so that it runs as an Offline Bundle. Paul then creates some tests to ensure certain important behavior get’s implemented down the road. Eric & team then go about programming the backend.
-
-
-PERSONAS
-* Jesse - designer
-    * Goals
-        * To make the app as beautiful as possible
-        * With as efficient of a workflow as possible
-    * Challenge
-        * Having to communicating with developers in order to implement changes is inefficient & error prone
-    * How we help
-        * Enabling the designer to implement updates directly without having to communicate them to a dev
-* Eric - SW
-    * Goals
-        * Implement updates as efficiently as possible, with as smooth of a process as possible
-    * Challenge
-        * Being involved in small updates is a bother & distracts from real work
-        * UI programming is complicated & there is a lot of duplication between projects
-    * How we help
-        * Reduces dev involvement in small updates & iterations with client
-        * Enforces best practice architecture
-        * Helps enables more sharing between projects
-* PM - Product Manager person
-    * Goals
-        * Get the customer to agree on a specific design
-        * Make sure that the agreed upon design is what actually gets implemented
-    * Challenges
-        * Interacting with designers & devs to iterate over mockups is inefficient & error prone
-    * How we help
-        * More efficient way for application to leverage initial mockup effort
-
